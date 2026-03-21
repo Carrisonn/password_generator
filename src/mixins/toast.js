@@ -5,7 +5,7 @@ export const toast = Swal.mixin({
   background: '#a554f0',
   position: 'top',
   showConfirmButton: false,
-  timer: 4000,
+  timer: 5000,
   padding: '0.5rem',
   color: '#fff'
 })
